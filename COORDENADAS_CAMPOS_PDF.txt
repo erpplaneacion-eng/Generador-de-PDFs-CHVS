@@ -1,0 +1,49 @@
+================================================================================
+COORDENADAS EXACTAS PARA COLOCAR $100,000 EN EL PDF
+================================================================================
+
+CAMPO 1: "Me adeuda la suma de"
+--------------------------------
+Posición X: 158.42 puntos
+Posición Y (PDF): 477.95 puntos
+Posición Y (ReportLab): 363.97 puntos
+Línea de entrada: Y=482.95, X=[155.42, 430.75]
+
+CAMPO 2: "Valor en Letras:"
+--------------------------------
+Posición X: 158.42 puntos
+Posición Y (PDF): 489.95 puntos
+Posición Y (ReportLab): 351.97 puntos
+Línea de entrada: Y=494.95, X=[155.42, 430.75]
+
+CAMPO 3: "VALOR A PAGAR"
+--------------------------------
+Posición X: 279.47 puntos
+Posición Y (PDF): 635.42 puntos
+Posición Y (ReportLab): 206.50 puntos
+(Después del texto "VALOR A PAGAR")
+
+================================================================================
+NOTAS IMPORTANTES:
+================================================================================
+
+1. Sistema de coordenadas:
+   - En PDF: Y=0 está en la parte SUPERIOR
+   - En ReportLab: Y=0 está en la parte INFERIOR
+   - Conversión: Y_ReportLab = 841.92 - Y_PDF
+
+2. Unidades:
+   - Todas las coordenadas están en puntos (points)
+   - 1 punto = 1/72 pulgadas
+   - A4 = 595.32 x 841.92 puntos
+
+3. Fuente recomendada:
+   - Helvetica, tamaño 10 puntos
+   - Ajustar según necesidad visual
+
+4. Valores a colocar:
+   - Campo 1 y 3: "$100,000"
+   - Campo 2: "CIEN MIL PESOS M/CTE" (o el texto en letras que corresponda)
+
+================================================================================
+
